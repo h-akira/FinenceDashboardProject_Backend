@@ -3,7 +3,7 @@
 version = 0.1
 
 [default.global.parameters]
-stack_name = "stack-fdp-main"
+stack_name = "stack-finance-dashboard-main"
 
 [default.build.parameters]
 cached = true

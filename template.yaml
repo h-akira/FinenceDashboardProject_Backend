@@ -161,7 +161,7 @@ Resources:
     Type: AWS::Serverless::Api
     DependsOn: ApiGatewayAccountConfig
     Properties:
-      Name: 'api-fdp-main'
+      Name: 'api-finance-dashboard-main'
       StageName: 'stage-01'
       EndpointConfiguration: REGIONAL
       AccessLogSetting:
