@@ -1,15 +1,14 @@
 version: 0.2
 
 env:
-  variables:
-    # Backend deployment settings
-    WAMBDA_DEBUG: "true"
-    WAMBDA_USE_MOCK: "false"
-    WAMBDA_NO_AUTH: "false"
-    WAMBDA_DENY_SIGNUP: "false"
-    WAMBDA_DENY_LOGIN: "false"
-    WAMBDA_LOG_LEVEL: "DEBUG"
-    DYNAMODB_TABLE: "table-fdp-main"
+  parameter-store:
+    WAMBDA_DEBUG: /Dashboard/WAMBDA/DEBUG
+    WAMBDA_USE_MOCK: /Dashboard/WAMBDA/USE_MOCK
+    WAMBDA_NO_AUTH: /Dashboard/WAMBDA/NO_AUTH
+    WAMBDA_DENY_SIGNUP: /Dashboard/WAMBDA/DENY_SIGNUP
+    WAMBDA_DENY_LOGIN: /Dashboard/WAMBDA/DENY_LOGIN
+    WAMBDA_LOG_LEVEL: /Dashboard/WAMBDA/LOG_LEVEL
+    DYNAMODB_TABLE: /Dashboard/DynamoDB/main/table_name
 
 phases:
   install:

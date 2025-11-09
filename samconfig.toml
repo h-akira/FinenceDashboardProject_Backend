@@ -3,7 +3,7 @@
 version = 0.1
 
 [default.global.parameters]
-stack_name = "stack-finance-dashboard-main"
+stack_name = "stack-finance-dashboard-backend"
 
 [default.build.parameters]
 cached = true
